@@ -116,6 +116,13 @@ const ContactForm = () => {
             marginRight: '1rem',
           }}
         />
+        <Typography
+          size="small"
+          style={{
+            marginRight: '1rem',
+          }}
+          text={<>Monastir, Tunisia | <a href="tel:+21628389519">+216 28 389 519</a></>}
+        />
         <SocialLinks color="primary" />
       </div>
       <hr />

@@ -1,6 +1,6 @@
 # Ahmed Mahfoudh — Portfolio
 
-One-page portfolio for Ahmed Mahfoudh, Senior Ruby on Rails Engineer and Team
+One-page portfolio for Ahmed Mahfoudh, Senior Ruby on Rails Developer and Team
 Lead. Built with React, styled-components and SASS, deployed on Netlify.
 
 ## What it shows

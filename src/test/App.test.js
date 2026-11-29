@@ -8,16 +8,18 @@ describe('portfolio', () => {
   test('shows the name and the current role', () => {
     render(<App />);
     expect(screen.getByText('Ahmed Mahfoudh')).toBeInTheDocument();
-    expect(screen.getByText('Senior Ruby on Rails Engineer & Team Lead')).toBeInTheDocument();
+    expect(screen.getByText('Senior Ruby on Rails Developer and Team Lead')).toBeInTheDocument();
+    expect(screen.getByText('Based in Tunisia — Available for relocation to the United Kingdom & Germany')).toBeInTheDocument();
+    expect(screen.getByText('+216 28 389 519')).toBeInTheDocument();
   });
 
   test('shows the three case studies', () => {
     render(<App />);
     expect(screen.getByText('Selected Engineering Case Studies')).toBeInTheDocument();
     expect(screen.getAllByText('View Architecture & Breakdown')).toHaveLength(3);
-    expect(screen.getByText('Monolith-to-API Architectural Migration')).toBeInTheDocument();
-    expect(screen.getByText('30% CPU Reduction via Query and Cache Engineering')).toBeInTheDocument();
-    expect(screen.getByText('Idempotent Financial and Accounting Sync Pipeline')).toBeInTheDocument();
+    expect(screen.getByText('Legacy AngularJS to Rails 8 / Hotwire Migration & Enterprise Integrations')).toBeInTheDocument();
+    expect(screen.getByText('30% CPU Reduction, Adyen Migration & Security Hardening')).toBeInTheDocument();
+    expect(screen.getByText('Xero Accounting Integration & Automated Financial Reporting')).toBeInTheDocument();
   });
 
   test('opens a case study and closes it with Escape', async () => {

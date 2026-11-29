@@ -1,27 +1,27 @@
 export const SKILLS = [
   {
-    group: 'Backend & Rails Ecosystem',
-    items: ['Ruby on Rails', 'Ruby', 'REST APIs', 'MVC & Service Objects', 'Sidekiq', 'RSpec', 'Minitest'],
+    group: 'Back-End',
+    items: ['Ruby on Rails (up to v8)', 'Ruby', 'REST APIs', 'MVC architecture', 'Hotwire (Turbo Streams, Stimulus)', 'Sidekiq', 'Redis', 'ActiveAdmin', 'Rack::Attack', 'Noticed'],
   },
   {
-    group: 'Data & Performance',
-    items: ['PostgreSQL (Indexing & Query Tuning)', 'Redis (Caching & Queues)', 'MySQL', 'Neo4j'],
+    group: 'Integrations',
+    items: ['SSO / Active Directory', 'SAP', 'Adyen', 'Xero', 'QuickBooks', 'AWS S3 / SFTP', 'Webhooks'],
   },
   {
-    group: 'Frontend',
-    items: ['JavaScript (ES6+)', 'TypeScript', 'Angular', 'React', 'Redux', 'HTML5', 'CSS3/Sass'],
+    group: 'Databases',
+    items: ['PostgreSQL', 'MySQL', 'Neo4j', 'Indexing & Query Optimization'],
   },
   {
-    group: 'Architecture & DevOps',
-    items: ['Monolith-to-API Migration', 'CI/CD Pipelines', 'Git/GitHub', 'Capistrano', 'Heroku', 'TDD/BDD'],
+    group: 'Front-End',
+    items: ['JavaScript (ES6+)', 'Angular / AngularJS', 'React', 'Redux', 'HTML5', 'CSS3 / Sass'],
   },
   {
-    group: 'Leadership & Collaboration',
-    items: ['Technical Mentorship', 'Code Review Governance', 'Agile/Scrum', 'Stakeholder Alignment'],
+    group: 'DevOps & Testing',
+    items: ['Docker', 'Kamal', 'Capistrano', 'Heroku', 'GitHub Actions', 'CI/CD', 'Git', 'RSpec', 'Minitest', 'TDD / BDD'],
   },
   {
-    group: 'Languages',
-    items: ['English (Professional)', 'French (Professional)', 'Arabic (Native)'],
+    group: 'Leadership & Languages',
+    items: ['Team Management (6 devs)', 'Code Review', 'Mentoring', 'Architecture Design', 'Release Management', 'English (C1)', 'French (B2)', 'Arabic (Native)'],
   },
 ];
 

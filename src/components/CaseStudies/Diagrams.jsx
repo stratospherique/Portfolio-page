@@ -2,29 +2,39 @@ import React from 'react';
 import PropTypes from 'prop-types';
 import { theme } from 'helpers/constants';
 
-const Node = ({ x, label, width }) => (
+const Node = ({ x, y, label, width }) => (
   <g>
-    <rect x={x} y="88" width={width} height="46" rx="6" fill="none" stroke="currentColor" strokeWidth="1.5" />
-    <text x={x + width / 2} y="116" textAnchor="middle" fontSize="11" fill="currentColor">{label}</text>
+    <rect x={x} y={y} width={width} height="46" rx="6" fill="none" stroke="currentColor" strokeWidth="1.5" />
+    <text
+      x={x + width / 2}
+      y={y + 28}
+      textAnchor="middle"
+      fontSize={label.length > 24 ? 8 : 11}
+      fill="currentColor"
+    >
+      {label}
+    </text>
   </g>
 );
 
 Node.propTypes = {
   x: PropTypes.number.isRequired,
+  y: PropTypes.number,
   label: PropTypes.string.isRequired,
   width: PropTypes.number,
 };
 
 Node.defaultProps = {
+  y: 88,
   width: 130,
 };
 
-const Arrow = ({ x1, x2, marker, both }) => (
+const Arrow = ({ x1, x2, y, marker, both }) => (
   <line
     x1={x1}
-    y1="111"
+    y1={y}
     x2={x2}
-    y2="111"
+    y2={y}
     stroke="currentColor"
     strokeWidth="1.5"
     markerEnd={`url(#${marker})`}
@@ -35,11 +45,13 @@ const Arrow = ({ x1, x2, marker, both }) => (
 Arrow.propTypes = {
   x1: PropTypes.number.isRequired,
   x2: PropTypes.number.isRequired,
+  y: PropTypes.number,
   marker: PropTypes.string.isRequired,
   both: PropTypes.bool,
 };
 
 Arrow.defaultProps = {
+  y: 111,
   both: false,
 };
 
@@ -69,44 +81,43 @@ Frame.propTypes = {
 export const ApiDiagram = () => (
   <Frame
     id="api"
-    title="Angular frontend calls a versioned Rails REST API, which delegates to service objects backed by PostgreSQL and Redis."
+    title="SSO / Active Directory and SAP connect to a Rails 8 + Hotwire application, Sidekiq handles AWS S3 / SFTP transfers, and Docker + Kamal deploys the app."
   >
-    <Node x={15} label="Angular SPA" />
-    <Node x={175} label="Rails REST API" />
-    <Node x={335} label="Service Objects" />
-    <Node x={495} label="Postgres + Redis" />
-    <Arrow x1={148} x2={172} marker="api-arrow" both />
-    <Arrow x1={308} x2={332} marker="api-arrow" both />
-    <Arrow x1={468} x2={492} marker="api-arrow" both />
+    <Node x={8} width={140} label="SSO / Active Directory & SAP" />
+    <Node x={170} width={140} label="Rails 8 + Hotwire" />
+    <Node x={332} width={140} label="Sidekiq + S3 / SFTP" />
+    <Node x={494} width={140} label="Docker / Kamal" />
+    <Arrow x1={150} x2={168} marker="api-arrow" both />
+    <Arrow x1={312} x2={330} marker="api-arrow" both />
+    <Arrow x1={474} x2={492} marker="api-arrow" />
   </Frame>
 );
 
 export const PerformanceDiagram = () => (
   <Frame
     id="performance"
-    title="Requests pass through rate limiting and a Redis cache before reaching optimized ActiveRecord queries."
+    title="Rack::Attack rate limiting and a Redis cache feed indexed PostgreSQL queries, while Adyen webhooks run through idempotent Sidekiq workers."
   >
-    <Node x={15} label="Request" />
-    <Node x={175} label="Rate Limit" />
-    <Node x={335} label="Redis Cache" />
-    <Node x={495} label="ActiveRecord" />
-    <Arrow x1={148} x2={172} marker="performance-arrow" />
-    <Arrow x1={308} x2={332} marker="performance-arrow" />
-    <Arrow x1={468} x2={492} marker="performance-arrow" />
+    <Node x={10} width={180} label="Rack::Attack Rate Limiting" />
+    <Node x={230} width={180} label="Rails + Redis Cache" />
+    <Node x={450} width={180} label="PostgreSQL (Indexed)" />
+    <Arrow x1={192} x2={228} marker="performance-arrow" />
+    <Arrow x1={412} x2={448} marker="performance-arrow" />
+    <Node x={10} y={150} width={220} label="Adyen Webhooks" />
+    <Node x={410} y={150} width={220} label="Idempotent Sidekiq Workers" />
+    <Arrow x1={232} x2={408} y={173} marker="performance-arrow" />
   </Frame>
 );
 
 export const PipelineDiagram = () => (
   <Frame
     id="pipeline"
-    title="Payment webhooks pass an idempotency guard, run on Sidekiq, and sync to accounting ledgers."
+    title="Adyen, QuickBooks and Xero APIs sync through a Rails financial engine to an ActiveAdmin reporting dashboard."
   >
-    <Node x={15} label="Adyen Webhooks" />
-    <Node x={175} label="Idempotency Guard" />
-    <Node x={335} label="Sidekiq Queue" />
-    <Node x={495} label="Xero / QuickBooks" />
-    <Arrow x1={148} x2={172} marker="pipeline-arrow" />
-    <Arrow x1={308} x2={332} marker="pipeline-arrow" />
-    <Arrow x1={468} x2={492} marker="pipeline-arrow" />
+    <Node x={10} width={190} label="Adyen / QuickBooks / Xero APIs" />
+    <Node x={225} width={190} label="Rails Financial Sync Engine" />
+    <Node x={440} width={190} label="ActiveAdmin Reporting Dashboard" />
+    <Arrow x1={202} x2={223} marker="pipeline-arrow" both />
+    <Arrow x1={417} x2={438} marker="pipeline-arrow" both />
   </Frame>
 );

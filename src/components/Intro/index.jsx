@@ -34,7 +34,7 @@ const Intro = () => {
       <div>
         <Typography text="Ahmed Mahfoudh" type="hero" size="large" />
         <Typography
-          text="Senior Ruby on Rails Engineer & Team Lead"
+          text="Senior Ruby on Rails Developer and Team Lead"
           size="medium"
           style={{
             margin: 0,
@@ -42,10 +42,17 @@ const Intro = () => {
           }}
         />
         <Typography
-          text="5+ years architecting scalable Ruby on Rails systems, optimizing high-traffic databases, and leading remote teams for companies in France, the UK, and Germany. Based in Tunisia — open to relocation to Europe."
+          text="Senior Ruby on Rails Developer and Team Lead with 5+ years of experience working remotely for European companies (France, UK, Germany). Specialized in Rails 8 / Hotwire, enterprise integrations (SSO / Active Directory, SAP, Adyen, Xero, AWS S3), PostgreSQL/Redis performance optimization, and leading a team of 6 developers."
           size="small"
           style={{
             marginTop: '1rem',
+          }}
+        />
+        <Typography
+          text="Based in Tunisia — Available for relocation to the United Kingdom & Germany"
+          size="small"
+          style={{
+            marginTop: '.5rem',
           }}
         />
         <CtaRow>

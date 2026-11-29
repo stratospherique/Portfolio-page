@@ -27,7 +27,14 @@ const Summary = () => (
       }}
     />
     <Typography
-      text="I am a Senior Web Developer and Team Lead specializing in the Ruby on Rails ecosystem and scalable web architectures. With over 5 years of experience collaborating remotely with European engineering teams, I focus on bridging complex technical requirements with pragmatic business delivery — from database indexing and background job throughput to clean API design and team mentorship."
+      text="I am a Senior Ruby on Rails Developer and Team Lead with 5+ years of experience working remotely for European companies in France, the UK and Germany. I specialize in Rails 8 / Hotwire, enterprise integrations (SSO / Active Directory, SAP, Adyen, Xero, AWS S3), PostgreSQL/Redis performance optimization, and leading a team of 6 developers."
+      size="small"
+      style={{
+        backgroundColor: theme.colors.secondary,
+      }}
+    />
+    <Typography
+      text="Research Master's Degree in Computer Science, Software Engineering (with Honors) — ISI, University of Tunis El Manar."
       size="small"
       style={{
         backgroundColor: theme.colors.secondary,
