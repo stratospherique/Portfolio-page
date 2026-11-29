@@ -66,7 +66,7 @@ const ContactForm = () => {
         body: new URLSearchParams({ 'form-name': 'contact', ...data }).toString(),
       });
       setStatus(res.ok ? 'sent' : 'failed');
-    } catch (e) {
+    } catch {
       setStatus('failed');
     }
   };
