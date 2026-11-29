@@ -1,7 +1,7 @@
 import React from 'react';
 import NavigationBar from 'components/NavigationBar';
 import Intro from 'components/Intro';
-import WorkSection from 'components/WorkSection';
+import CaseStudies from 'components/CaseStudies';
 import About from 'components/About';
 import Contact from 'components/Contact';
 import '../assets/css/reset.css';
@@ -12,7 +12,7 @@ const App = () => (
     <NavigationBar />
     <div className="container">
       <Intro />
-      <WorkSection />
+      <CaseStudies />
       <About />
       <Contact />
     </div>

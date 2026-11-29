@@ -1,6 +1,6 @@
 import React from 'react';
 import styled from 'styled-components';
-import Button from 'components/common/Button';
+import Cta from 'components/common/Cta';
 import Typography from 'components/common/Typography';
 import { theme } from 'helpers/constants';
 
@@ -9,6 +9,10 @@ const SummaryContainer = styled.div`
   flex-direction: column;
   align-items: flex-start;
   padding: 5vw;
+
+  & > a {
+    margin-top: 1rem;
+  }
 `;
 
 const Summary = () => (
@@ -23,21 +27,13 @@ const Summary = () => (
       }}
     />
     <Typography
-      text="I am a goal-driven, detail-oriented, and proactive developer. I like building eye-catching, yet efficient web products. The Diamond in the logo stands for code robustness, quality, and coherence with the best practices. If you need assistance in building a website or launching an online business, or you're on a talent hunt mission, don’t hesistate to contact me."
+      text="I am a Senior Web Developer and Team Lead specializing in the Ruby on Rails ecosystem and scalable web architectures. With over 5 years of experience collaborating remotely with European engineering teams, I focus on bridging complex technical requirements with pragmatic business delivery — from database indexing and background job throughput to clean API design and team mentorship."
       size="small"
       style={{
         backgroundColor: theme.colors.secondary,
       }}
     />
-    <Button
-      text="Get my resume"
-      type="primary"
-      bgColor="primary"
-      color="secondary"
-      size="small"
-      padding={2}
-      action={() => window.open('https://drive.google.com/file/d/1onrZK2ZR76KZm96pyQoyWsytvBuOEYpT/view?usp=sharing', '__blank')}
-    />
+    <Cta href="/resume/Ahmed_Mahfoudh_Resume.pdf" primary>Download Senior CV</Cta>
   </SummaryContainer>
 );
 

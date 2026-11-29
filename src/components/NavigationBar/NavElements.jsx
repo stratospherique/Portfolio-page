@@ -15,22 +15,22 @@ const NavLinksContainer = styled.nav`
   z-index: inherit;
 `;
 
-const NavElements = ({ handlePopupClose, isMobileView, isScrolled = false }) => (
-  <NavLinksContainer isMobileView={isMobileView}>
-    <NavigationLink arrowEnabled={isMobileView} handleClick={handlePopupClose} IdPath="intro" text="Intro  </>" isScrolled={isScrolled} />
-    <NavigationLink arrowEnabled={isMobileView} handleClick={handlePopupClose} IdPath="work-section" text="Portfolio" isScrolled={isScrolled} />
+const NavElements = ({ handlePopupClose, isMobileView, isScrolled }) => (  <NavLinksContainer isMobileView={isMobileView}>
+    <NavigationLink arrowEnabled={isMobileView} handleClick={handlePopupClose} IdPath="work-section" text="Case Studies" isScrolled={isScrolled} />
     <NavigationLink arrowEnabled={isMobileView} handleClick={handlePopupClose} IdPath="about" text="About" isScrolled={isScrolled} />
     <NavigationLink arrowEnabled={isMobileView} handleClick={handlePopupClose} IdPath="contact" text="Contact" isScrolled={isScrolled} />
   </NavLinksContainer>
 );
 
 NavElements.propTypes = {
-  handlePopupClose: PropTypes.func.isRequired,
-  isMobileView: PropTypes.bool.isRequired,
+  handlePopupClose: PropTypes.func,
+  isMobileView: PropTypes.bool,
   isScrolled: PropTypes.bool,
 };
 
 NavElements.defaultProps = {
+  handlePopupClose: undefined,
+  isMobileView: false,
   isScrolled: false,
 };
 

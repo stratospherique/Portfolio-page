@@ -30,16 +30,16 @@ const SocialContainer = styled.div`
 
 const SocialLinks = ({ color }) => (
   <SocialContainer color={color}>
-    <a href="https://twitter.com/AhmedMahfoudh8" target="_blank" rel="noopener noreferrer">
+    <a href="https://twitter.com/AhmedMahfoudh8" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
       <FontAwesomeIcon icon={faTwitter} size="lg" />
     </a>
-    <a href="https://www.linkedin.com/in/ahmed-mahfoudh/" target="_blank" rel="noopener noreferrer">
+    <a href="https://www.linkedin.com/in/ahmed-mahfoudh/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
       <FontAwesomeIcon icon={faLinkedin} size="lg" />
     </a>
-    <a href="https://github.com/stratospherique" target="_blank" rel="noopener noreferrer">
+    <a href="https://github.com/stratospherique" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
       <FontAwesomeIcon icon={faGithub} size="lg" />
     </a>
-    <a href="mailto:ahmed.mahfoudh1991@gmail.com" target="_blank" rel="noopener noreferrer">
+    <a href="mailto:ahmed.mahfoudh1991@gmail.com" aria-label="Email">
       <FontAwesomeIcon icon={faEnvelope} size="lg" />
     </a>
   </SocialContainer>
