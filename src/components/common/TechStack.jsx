@@ -10,7 +10,7 @@ const StackContainer = styled.div`
   flex-wrap: wrap;
 
   & > span {
-    display: iniline-block;
+    display: inline-block;
     width: auto;
     background-color: ${theme.colors.fourth};
     color: ${theme.colors.secondary};
@@ -28,7 +28,7 @@ const StackContainer = styled.div`
   }
 `;
 
-const TechStack = ({ techList, className }) => (
+const TechStack = ({ techList, className = '' }) => (
   <StackContainer className={className}>
     {
       techList.map(tech => (
@@ -42,7 +42,11 @@ const TechStack = ({ techList, className }) => (
 
 TechStack.propTypes = {
   techList: PropTypes.array.isRequired,
-  className: PropTypes.string.isRequired,
+  className: PropTypes.string,
+};
+
+TechStack.defaultProps = {
+  className: '',
 };
 
 export default TechStack;

@@ -108,7 +108,7 @@ const Pic = styled(Screenshot)`
 `;
 
 const Project = ({ project, onClose }) => {
-  const isMobileView = useMediaQuery(`max-width: ${theme.breakpoints.md}`);
+  const isMobileView = useMediaQuery(`(max-width: ${theme.breakpoints.md}px)`);
   const [activePreviewIndex, setActivePreviewIndex] = useState(0);
   const handleChangePreview = (index = 0) => {
     setActivePreviewIndex(index);

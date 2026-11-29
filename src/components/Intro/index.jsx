@@ -20,7 +20,7 @@ const IntroContainer = styled.div`
 `;
 
 const Intro = () => {
-  const isMobileView = useMediaQuery(`(max-width: ${theme.breakpoints.lg})`);
+  const isMobileView = useMediaQuery(`(max-width: ${theme.breakpoints.lg}px)`);
   return (
     <IntroContainer id="intro" isMobileView={isMobileView}>
       <div>
