@@ -45,5 +45,4 @@ const useMediaQuery = query => {
   return isMatch;
 };
 
-// eslint-disable-next-line import/prefer-default-export
 export { useMediaQuery };

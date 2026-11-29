@@ -11,5 +11,4 @@ const popUpReducer = (state = false, action) => {
   }
 };
 
-// eslint-disable-next-line import/prefer-default-export
 export { popUpReducer };
