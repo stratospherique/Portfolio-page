@@ -28,6 +28,17 @@ body {
   }
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
+#intro,
+#work-section,
+#about,
+#contact {
+  scroll-margin-top: 100px;
+}
+
 #root {
   position: relative;
   display: flex;
@@ -47,6 +58,8 @@ body {
 
 .container {
   margin-top: 100px;
+  width: 100%;
+  padding: 0 1rem;
 }
 
 
