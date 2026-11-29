@@ -1,48 +1,18 @@
-import { useState, useCallback, useEffect } from 'react';
-import debounce from 'lodash/debounce';
+import { useState, useEffect } from 'react';
 
 const useMediaQuery = query => {
-  const [isMatch, setIsMatch] = useState(false);
-  const [width, setWidth] = useState(document.documentElement.clientWidth);
-
-  const decipherQuery = query => {
-    const attributeRegex = new RegExp(/(max-width:|min-width:)/g);
-    const valuesRegex = new RegExp(/\d+/g);
-    const attributes = query.match(attributeRegex);
-    const values = query.match(valuesRegex);
-    return attributes.map((e, index) => [e, Number(values[index])]);
-  };
-
-  const updateMatchState = useCallback(() => {
-    const expressions = decipherQuery(query);
-    setIsMatch(expressions.every(([attr, value]) => {
-      switch (attr) {
-        case 'max-width:':
-          return width < value;
-        case 'min-width:':
-          return width > value;
-        default:
-          return false;
-      }
-    }));
-    // eslint-disable-next-line
-  }, [width]);
-
-  const handleResize = () => {
-    setWidth(document.documentElement.clientWidth);
-  };
+  const [isMatch, setIsMatch] = useState(() => window.matchMedia(query).matches);
 
   useEffect(() => {
-    window.addEventListener('resize', debounce(handleResize, 500));
+    const mql = window.matchMedia(query);
+    const onChange = e => setIsMatch(e.matches);
+    setIsMatch(mql.matches);
+    mql.addEventListener('change', onChange);
+    return () => mql.removeEventListener('change', onChange);
+  }, [query]);
 
-    return () => window.removeEventListener('resize', handleResize);
-  }, []);
-
-  useEffect(() => {
-    updateMatchState();
-    // eslint-disable-next-line
-  }, [width]);
   return isMatch;
 };
 
+// eslint-disable-next-line
 export { useMediaQuery };
