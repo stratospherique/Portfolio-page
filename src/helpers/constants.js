@@ -25,14 +25,6 @@ export const SKILLS = [
   },
 ];
 
-export const BREAK_POINTS = {
-  xs: 0,
-  sm: 600,
-  md: 960,
-  lg: 1280,
-  xl: 1920,
-};
-
 export const theme = {
   colors: {
     primary: '#F9855B',
@@ -42,13 +34,6 @@ export const theme = {
     hover: '#fff',
   },
   spacing: (val = 1) => `${val * 8}px`,
-  buttons: {
-    spacings: {
-      small: '.5rem',
-      medium: '1rem',
-      large: '1.5rem',
-    },
-  },
   typography: {
     fontSizes: {
       xs: '.75em',

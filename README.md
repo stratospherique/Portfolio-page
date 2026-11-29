@@ -1,77 +1,41 @@
-![beta development](https://img.shields.io/badge/beta-development-green?style=flat-square)
-![Hireable](https://cdn.rawgit.com/hiendv/hireable/master/styles/default/yes.svg)
+# Ahmed Mahfoudh — Portfolio
 
-# 💻 Portfolio
+One-page portfolio for Ahmed Mahfoudh, Senior Ruby on Rails Engineer and Team
+Lead. Built with React, styled-components and SASS, deployed on Netlify.
 
-<div align="center" >
-<h1>Mobile View</h1>
-<img src="mobile.png" />
-</div>
+## What it shows
 
-<div align="center" >
-<h1>Web View</h1>
-<img src="web.png" />
-</div>
+- Hero with the current role, location and relocation availability.
+- Three selected engineering case studies (anonymized, NDA-safe) with inline
+  SVG architecture diagrams.
+- Skills matrix grouped by domain.
+- Contact form backed by Netlify Forms.
 
-- Portfolio Page is a web app in which I present a collection of my best web projects.
-
-### Technologies Used
-
-In this app we used the following technologies:
-
-HTML | CSS(SASS) | Javascript | React 
------------- | ------------- | ----------- | -----------
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/HTML5_logo_and_wordmark.svg/1200px-HTML5_logo_and_wordmark.svg.png" width="50" /> | <img src="https://img.icons8.com/windows/64/000000/sass.png"> | <img src="https://img.icons8.com/color/48/000000/javascript.png"> | <img src="https://img.icons8.com/officel/40/000000/react.png">
-
-
-## ✨ Live Demo
-
-You can look at it [here](http://ahmed-mahfoudh.netlify.com/)
-
-## 🚀 Getting Started
-
-To get a local copy up and running follow these simple example steps.
-
-### Clone
-
-```sh
-git clone git@github.com:stratospherique/Portfolio-page.git
-cd Portfolio-page
-```
-
-### Install
+## Run locally
 
 ```sh
 npm install
-```
-
-### Usage
-
-```sh
 npm start
 ```
 
-## :pencil2: Todo
-- Tests to be added
+Node 20 or newer. Build with `npm run build`, test with `npm test`.
+
+## Deploy
+
+Netlify builds `npm run build` and publishes `build/`. The contact form is a
+Netlify Form named `contact`; the hidden form in `public/index.html` is required
+so Netlify detects it at deploy time. Add an email notification under
+Site configuration → Forms after the first deploy.
+
+## Resume
+
+Drop the PDF at `public/resume/Ahmed_Mahfoudh_Resume.pdf`. Both "Download
+Senior CV" buttons point there.
 
 ## Author
 
-:male_detective: Ahmed Mahfoudh
+Ahmed Mahfoudh
 
-- [Github](https://github.com/stratospherique)
-- [Linkedin](https://www.linkedin.com/in/ahmed-mahfoudh/)
-- [Twitter](https://twitter.com/AhmedMahfoudh8)
-- [Email](mailto:ahmed.mahfoudh1991@gmail.com?subject=Website%20Inquiry)
-
-## 🤝 Contributing
-
-Contributions, issues and feature requests are welcome!
-
-Feel free to check the [issues page](issues/).
-
-## Show your support
-
-Give a ⭐️ if you like this project!
-
-> “There is no exercise better for the heart than reaching down and lifting people up.”
-John Holmes
+- [GitHub](https://github.com/stratospherique)
+- [LinkedIn](https://www.linkedin.com/in/ahmed-mahfoudh/)
+- [Email](mailto:ahmed.mahfoudh1991@gmail.com)

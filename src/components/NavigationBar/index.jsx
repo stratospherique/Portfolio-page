@@ -4,7 +4,7 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faBars } from '@fortawesome/free-solid-svg-icons';
 import styled from 'styled-components';
 import { useMediaQuery } from 'helpers/hooks';
-import { BREAK_POINTS, theme } from 'helpers/constants';
+import { theme } from 'helpers/constants';
 import PopUpDialog from 'components/common/PopUpDialog';
 import Button from 'components/common/Button';
 import Logo from './Logo';
@@ -26,7 +26,7 @@ const HeaderContainer = styled.header`
 const AnimatedNav = animated(HeaderContainer);
 
 const NavigationBar = () => {
-  const isMobileView = useMediaQuery(`(max-width: ${BREAK_POINTS.sm}px)`);
+  const isMobileView = useMediaQuery(`(max-width: ${theme.breakpoints.sm}px)`);
   const [isScrolled, setIsScrolled] = useState(window.scrollY > 100);
   const [toggled, setToggled] = useState(false);
 
