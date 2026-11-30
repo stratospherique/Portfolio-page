@@ -17,19 +17,20 @@ describe('portfolio', () => {
     render(<App />);
     expect(screen.getByText('Selected Engineering Case Studies')).toBeInTheDocument();
     expect(screen.getAllByText('View Architecture & Breakdown')).toHaveLength(3);
-    expect(screen.getByText('Legacy AngularJS to Rails 8 / Hotwire Migration & Enterprise Integrations')).toBeInTheDocument();
-    expect(screen.getByText('30% CPU Reduction, Adyen Migration & Security Hardening')).toBeInTheDocument();
-    expect(screen.getByText('Xero Accounting Integration & Automated Financial Reporting')).toBeInTheDocument();
+    expect(screen.getByText('Enterprise B2B Platform Modernization & Integrations')).toBeInTheDocument();
+    expect(screen.getByText('High-Traffic Booking Platform Performance & Payment Upgrade')).toBeInTheDocument();
+    expect(screen.getByText('Automated Financial & Accounting Synchronization')).toBeInTheDocument();
   });
 
   test('opens a case study and closes it with Escape', async () => {
     render(<App />);
     fireEvent.click(screen.getAllByText('View Architecture & Breakdown')[0]);
-    expect(screen.getByText('The Challenge')).toBeInTheDocument();
+    expect(screen.getByText('Key Highlights')).toBeInTheDocument();
+    expect(screen.getByText('The Context & Problem')).toBeInTheDocument();
 
     fireEvent.keyDown(window, { key: 'Escape' });
 
-    await wait(() => expect(screen.queryByText('The Challenge')).not.toBeInTheDocument());
+    await wait(() => expect(screen.queryByText('The Context & Problem')).not.toBeInTheDocument());
   });
 
   test('submits the contact form to Netlify Forms', async () => {

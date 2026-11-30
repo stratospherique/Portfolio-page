@@ -9,7 +9,7 @@ const Node = ({ x, y, label, width }) => (
       x={x + width / 2}
       y={y + 28}
       textAnchor="middle"
-      fontSize={label.length > 24 ? 8 : 11}
+      fontSize={label.length > 34 ? 7 : label.length > 24 ? 8 : 11}
       fill="currentColor"
     >
       {label}
@@ -81,15 +81,15 @@ Frame.propTypes = {
 export const ApiDiagram = () => (
   <Frame
     id="api"
-    title="SSO / Active Directory and SAP connect to a Rails 8 + Hotwire application, Sidekiq handles AWS S3 / SFTP transfers, and Docker + Kamal deploys the app."
+    title="Corporate SSO / Active Directory and SAP connect to a Rails 8 + Hotwire application, Sidekiq handles AWS S3 / SFTP transfers, and Docker + Kamal deploys the app."
   >
-    <Node x={8} width={140} label="SSO / Active Directory & SAP" />
-    <Node x={170} width={140} label="Rails 8 + Hotwire" />
-    <Node x={332} width={140} label="Sidekiq + S3 / SFTP" />
-    <Node x={494} width={140} label="Docker / Kamal" />
-    <Arrow x1={150} x2={168} marker="api-arrow" both />
-    <Arrow x1={312} x2={330} marker="api-arrow" both />
-    <Arrow x1={474} x2={492} marker="api-arrow" />
+    <Node x={8} width={145} label="Corporate SSO / Active Directory & SAP" />
+    <Node x={170} width={145} label="Rails 8 + Hotwire (Turbo/Stimulus)" />
+    <Node x={332} width={145} label="Sidekiq + AWS S3 / SFTP" />
+    <Node x={494} width={145} label="Docker / Kamal Deployment" />
+    <Arrow x1={155} x2={168} marker="api-arrow" both />
+    <Arrow x1={317} x2={330} marker="api-arrow" both />
+    <Arrow x1={479} x2={492} marker="api-arrow" />
   </Frame>
 );
 

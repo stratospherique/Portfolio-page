@@ -33,9 +33,29 @@ const Container = styled.article`
     line-height: 1.6;
   }
 
+  .subtitle {
+    margin: 0 0 1rem;
+    font-size: .95em;
+    line-height: 1.5;
+  }
+
   .meta {
     font-size: .85em;
     margin-bottom: 1rem;
+  }
+
+  ul {
+    margin: 0;
+    padding-left: 1.25rem;
+  }
+
+  li {
+    margin-bottom: .4rem;
+    line-height: 1.6;
+  }
+
+  strong {
+    color: ${theme.colors.fourth};
   }
 `;
 
@@ -51,14 +71,21 @@ const Detail = ({ study }) => {
   return (
     <Container>
       <h2 id={`case-${study.id}`}>{study.title}</h2>
+      <p className="subtitle">{study.summary}</p>
       <p className="meta">{study.role} — {study.context} | {study.period}</p>
       <TechStack techList={study.tags} />
-      <h3>The Challenge</h3>
+      <h3>Key Highlights</h3>
+      <ul>
+        {
+          study.highlights.map(({ label, text }) => (
+            <li key={label}><strong>{label}:</strong> {text}</li>
+          ))
+        }
+      </ul>
+      <h3>The Context &amp; Problem</h3>
       <p>{study.challenge}</p>
-      <h3>Architecture</h3>
+      <h3>Technical Implementation</h3>
       <p>{study.solution}</p>
-      <h3>Impact</h3>
-      <p>{study.impact}</p>
       { Diagram && <Diagram /> }
     </Container>
   );
